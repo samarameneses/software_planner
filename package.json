@@ -16,12 +16,12 @@
   ],
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/samarameneses/software_planner.git"
+    "url": "git+https://github.com/samarameneses/skill_software_planner.git"
   },
   "bugs": {
-    "url": "https://github.com/samarameneses/software_planner/issues"
+    "url": "https://github.com/samarameneses/skill_software_planner/issues"
   },
-  "homepage": "https://github.com/samarameneses/software_planner#readme",
+  "homepage": "https://github.com/samarameneses/skill_software_planner#readme",
   "keywords": [
     "codex",
     "skill",

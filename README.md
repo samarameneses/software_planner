@@ -1,8 +1,26 @@
-# Software Planner
+# Software Planner Skill
 
-Software Planner is a Codex skill for planning a software product end to end from a niche or idea.
+This repository contains a public Codex skill. The skill definition is intentionally visible at the repository root:
+
+```text
+SKILL.md
+```
+
+Software Planner plans a software product end to end from a niche or idea.
 
 It runs a sequential planning workflow that covers discovery, market research, competitors, ICP, MVP scope, requirements, architecture, user flows, roadmap, Plane.so import payloads, and execution prompts for AI-assisted development.
+
+## Why There Is A `bin/` Folder
+
+The `bin/` folder is only for installation through `npx`.
+
+- `SKILL.md` is the actual skill.
+- `templates/` contains the markdown templates the skill uses.
+- `references/` contains internal reference material for the skill.
+- `bin/install.js` is the small installer that copies the skill into `~/.codex/skills/software-planner`.
+- `package.json` tells `npx` which installer command to run.
+
+Without `bin/install.js`, people could still clone the repository manually, but they could not install it with a simple `npx` command.
 
 ## What It Produces
 
@@ -51,13 +69,13 @@ The skill generates a modular planning package:
 Install directly from GitHub with npx:
 
 ```bash
-npx github:samarameneses/software_planner
+npx github:samarameneses/skill_software_planner
 ```
 
 If you already installed it and want to replace the local copy:
 
 ```bash
-npx github:samarameneses/software_planner -- --force
+npx github:samarameneses/skill_software_planner -- --force
 ```
 
 By default, the installer copies the skill to:
@@ -69,7 +87,7 @@ By default, the installer copies the skill to:
 To install into another skills directory:
 
 ```bash
-npx github:samarameneses/software_planner -- --target /path/to/skills
+npx github:samarameneses/skill_software_planner -- --target /path/to/skills
 ```
 
 After installing, restart Codex if it was already open.
