@@ -4,7 +4,7 @@
   "description": "Codex skill for end-to-end software product planning.",
   "license": "MIT",
   "bin": {
-    "software-planner": "bin/install.js"
+    "software-planner": "bin/install.py"
   },
   "files": [
     "bin/",

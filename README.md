@@ -17,10 +17,10 @@ The `bin/` folder is only for installation through `npx`.
 - `SKILL.md` is the actual skill.
 - `templates/` contains the markdown templates the skill uses.
 - `references/` contains internal reference material for the skill.
-- `bin/install.js` is the small installer that copies the skill into `~/.codex/skills/software-planner`.
+- `bin/install.py` is the small Python installer that copies the skill into `~/.codex/skills/software-planner`.
 - `package.json` tells `npx` which installer command to run.
 
-Without `bin/install.js`, people could still clone the repository manually, but they could not install it with a simple `npx` command.
+Without `bin/install.py`, people could still clone the repository manually, but they could not install it with a simple `npx` command.
 
 ## What It Produces
 
@@ -47,7 +47,7 @@ The skill generates a modular planning package:
 +-- LICENSE
 +-- package.json
 +-- bin/
-|   +-- install.js
+|   +-- install.py
 +-- references/
 |   +-- plane-api.md
 +-- templates/
