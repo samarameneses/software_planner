@@ -27,6 +27,9 @@ The skill generates a modular planning package:
 +-- SKILL.md
 +-- README.md
 +-- LICENSE
++-- package.json
++-- bin/
+|   +-- install.js
 +-- references/
 |   +-- plane-api.md
 +-- templates/
@@ -43,14 +46,48 @@ The skill generates a modular planning package:
     +-- 10-execution-prompts.md
 ```
 
-## Usage
+## Install
 
-Install or copy this folder into your Codex skills directory, then ask Codex to plan a software product from a niche or idea.
+Install directly from GitHub with npx:
+
+```bash
+npx github:samarameneses/software_planner
+```
+
+If you already installed it and want to replace the local copy:
+
+```bash
+npx github:samarameneses/software_planner -- --force
+```
+
+By default, the installer copies the skill to:
+
+```text
+~/.codex/skills/software-planner
+```
+
+To install into another skills directory:
+
+```bash
+npx github:samarameneses/software_planner -- --target /path/to/skills
+```
+
+After installing, restart Codex if it was already open.
+
+## Usage
 
 Example:
 
 ```text
 Use software-planner to plan a SaaS for jiu-jitsu academy management.
+```
+
+## npm
+
+This repository is structured as an npm executable package. If it is published to npm later, users will also be able to run:
+
+```bash
+npx software-planner
 ```
 
 ## License

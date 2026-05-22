@@ -1,0 +1,36 @@
+{
+  "name": "software-planner",
+  "version": "1.0.0",
+  "description": "Codex skill for end-to-end software product planning.",
+  "license": "MIT",
+  "bin": {
+    "software-planner": "bin/install.js"
+  },
+  "files": [
+    "bin/",
+    "references/",
+    "templates/",
+    "SKILL.md",
+    "README.md",
+    "LICENSE"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/samarameneses/software_planner.git"
+  },
+  "bugs": {
+    "url": "https://github.com/samarameneses/software_planner/issues"
+  },
+  "homepage": "https://github.com/samarameneses/software_planner#readme",
+  "keywords": [
+    "codex",
+    "skill",
+    "software-planning",
+    "mvp",
+    "product-planning",
+    "plane"
+  ],
+  "engines": {
+    "node": ">=18"
+  }
+}
